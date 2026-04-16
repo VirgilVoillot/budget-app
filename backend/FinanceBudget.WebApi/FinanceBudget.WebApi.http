@@ -1,0 +1,6 @@
+@FinanceBudget.WebApi_HostAddress = http://localhost:5077
+
+GET {{FinanceBudget.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

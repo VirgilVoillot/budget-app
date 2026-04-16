@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceBudget.WebApi", "FinanceBudget.WebApi\FinanceBudget.WebApi.csproj", "{1C4C27E3-C8A8-41B5-81F2-1B49E66F2679}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceBudget.Application", "FinanceBudget.Application\FinanceBudget.Application.csproj", "{A4E582B1-4091-4925-ADD3-B1867DFC8286}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceBudget.Infrastructure", "FinanceBudget.Infrastructure\FinanceBudget.Infrastructure.csproj", "{E1C5C102-609D-4D55-A5D7-BC335B7DDFFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C4C27E3-C8A8-41B5-81F2-1B49E66F2679}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C4C27E3-C8A8-41B5-81F2-1B49E66F2679}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C4C27E3-C8A8-41B5-81F2-1B49E66F2679}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C4C27E3-C8A8-41B5-81F2-1B49E66F2679}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4E582B1-4091-4925-ADD3-B1867DFC8286}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4E582B1-4091-4925-ADD3-B1867DFC8286}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4E582B1-4091-4925-ADD3-B1867DFC8286}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4E582B1-4091-4925-ADD3-B1867DFC8286}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1C5C102-609D-4D55-A5D7-BC335B7DDFFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1C5C102-609D-4D55-A5D7-BC335B7DDFFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1C5C102-609D-4D55-A5D7-BC335B7DDFFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1C5C102-609D-4D55-A5D7-BC335B7DDFFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
